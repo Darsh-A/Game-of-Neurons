@@ -1,0 +1,34 @@
+# --- Python & Virtual Environments ---
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipython/
+
+# --- uv & Python Versioning ---
+# We keep pyproject.toml and uv.lock, but ignore the managed python installs
+.python-version
+
+# --- Machine Learning & Data (Crucial for Sem 8) ---
+# Don't track large datasets or heavy model weights
+data/
+datasets/
+*.h5
+*.pth
+*.pkl
+*.npy
+*.onnx
+models/
+checkpoint/
+
+# --- IDEs & System ---
+.vscode/
+.idea/
+.DS_Store
+*.swp
+# EndeavourOS / Thumbnails
+.directory
+
+
+# --- Referencces ---
+reference/
